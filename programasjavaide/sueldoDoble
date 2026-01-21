@@ -1,0 +1,33 @@
+import javax.swing.JOptionPane;
+public class sueldoDoble {
+    public static void main(String[] args) {
+    String nombre ="", salida="";
+    int horasTraba= 0, horasExtra=0;
+    double cuotaPorHora = 0.0, sueldo= 0.0;
+
+
+    nombre = JOptionPane.showInputDialog("Introduce el nombre");
+    horasTraba = Integer.parseInt(JOptionPane.showInputDialog("Introduce as horas trabajadas");
+    cuotaPorHora= Double.parseDouble(JOptionPane.showInputDialog("Introduce la cuota por hora"));
+
+    if(horasTraba >40){
+        horasExtra= horasTraba - 40;
+
+        sueldo= sueldo + cuotaPorHora + cuotaPorHora * 2 * horasExtra;
+
+    }else if(horasTraba <0){
+        sueldo = horasTraba * cuotaPorHora;
+    }else {
+        JOptionPane.showMessageDialog(null, "Horas trabajadas no validas");
+    }
+
+    salida = "===== Nomina ====="+
+            "\nnombre : " + nombre +
+            "\nHoras trabajadas: " + horasTraba +
+            "\nHoras extra: " + horasExtra +
+            "\nSueldo: " + sueldo;
+    
+    JOptionPane.showMessageDialog(null, salida);
+
+}
+}
