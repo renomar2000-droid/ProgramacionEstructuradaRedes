@@ -1,0 +1,33 @@
+[33mcommit d243c36e019189d8089702d2c1ff50563ac30538[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mrama-estructurascontrol[m[33m)[m
+Author: Renata Martinez <renomar2000@gmail.com>
+Date:   Thu Feb 12 14:58:57 2026 -0600
+
+    Estructuras de control, con topicos de Estructuras selectivas simples, dobles,
+    múltiples, estruccturas ciclicas for, while, do-while, expresiones, break, continue,
+    contadores, acumuladore: Terminadas
+
+[33mcommit 1358b73ff917c8c6e7b179c9fd5c1be85dbd1734[m
+Author: Renata Martinez <renomar2000@gmail.com>
+Date:   Wed Jan 28 14:54:57 2026 -0600
+
+    evaluacion_academica, menu.java,
+    evaluacion_academica.py: Terminados y Agregados
+
+[33mcommit a963119c25404339ed58733d6185ab8ad331c71d[m
+Author: Renata Martinez <renomar2000@gmail.com>
+Date:   Wed Jan 21 15:49:07 2026 -0600
+
+    FabricaCompuradoras.java, FabricaCompuradoras.py,
+    sueldoDoble.java, SueldoDoble.py: Agregados y Terminados
+
+[33mcommit 078da318ba66d76281c707ec7a9324dc682ea712[m
+Author: Renata Martinez <renomar2000@gmail.com>
+Date:   Mon Jan 19 21:09:30 2026 -0600
+
+    Agrego archivos creados desde Visual Studio Code
+
+[33mcommit 8596ae0e3e976eecb2027a6f35d7d28e5c5bad80[m[33m ([m[1;31morigin/main[m[33m, [m[1;32mmain[m[33m)[m
+Author: Renata Martinez <renomar2000@gmail.com>
+Date:   Thu Jan 15 14:55:59 2026 -0600
+
+    Logro: Ejercicos con if en Java y Python

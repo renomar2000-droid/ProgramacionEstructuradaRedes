@@ -1,0 +1,24 @@
+import javax.swing.*;
+
+/**
+ *Solicita un número entero positivo y determina si es primo.
+ */
+
+public class PrimoNoPrimo {
+    public static void main(String[] args) {
+        int num=0, divisores = 0;
+            num = Integer.parseInt(JOptionPane.showInputDialog("Ingresa un número:"));
+
+                for (int i = 1; i <= num; i++) {
+                    if (num % i == 0) {
+                        divisores++;
+                    }
+                }
+
+                if (divisores == 2) {
+                    JOptionPane.showMessageDialog(null, num + " es PRIMO.");
+                } else {
+                    JOptionPane.showMessageDialog(null, num + " NO es primo.");
+                }
+            }
+        }
